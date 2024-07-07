@@ -1,3 +1,2 @@
-# Usage
+# Malware Static Analysis
 
-## Malware Static Analysis
