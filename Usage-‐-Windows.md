@@ -26,5 +26,5 @@ Because this process can take a while, a flag has been added to invoke it. Also,
 You can include additional executables:
 `.wash, .wsf, .ws, .vbscript, .vbs, .vbe, .vb, .u3p, .shs, .shb, .sct, .scr, .rgs, .reg, .ps1, pif, .paf, .mst, .msp, .msi, .msc, .lnk, .jse, .job, .isu, .inx, .ins, .inf, .gadget, .exe, .ex, .cpl, .com, .cmd, .cab, .bin, .bat, .js`
 
-Performing Maleware static analysis:
-.\Forensicator.ps1 -malscan
+### Performing Malware static analysis:
+`.\Forensicator.ps1 -malscan`
