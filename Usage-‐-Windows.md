@@ -29,3 +29,7 @@ You can include additional executables:
 **Performing Malware static analysis:**
 
 `.\Forensicator.ps1 -malscan`
+
+# 👨‍💻 Malicious Web Traffic Analysis
+
+This feature looks at the browsing history of the Windows user and matches the visited URLs to a database of malicious URLs, the URL list is obtained from https://urlhaus.abuse.ch/downloads/text_recent/ and resides in the Forensicator-Share folder.
