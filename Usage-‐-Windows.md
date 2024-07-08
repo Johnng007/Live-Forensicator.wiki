@@ -32,4 +32,22 @@ You can include additional executables:
 
 # 👨‍💻 Malicious Web Traffic Analysis
 
-This feature looks at the browsing history of the Windows user and matches the visited URLs to a database of malicious URLs, the URL list is obtained from https://urlhaus.abuse.ch/downloads/text_recent/ and resides in the Forensicator-Share folder.
+Forensicator extracts Browsing History from Chrome, Mozilla Firefox, Edge, and IE. These visited URLs are further matched to a list of reported malicious URLs to determine if any user visited any well-known malicious URL.
+
+The URL list is obtained from https://urlhaus.abuse.ch/downloads/text_recent/ and resides in the Forensicator-Share folder.
+
+We will keep updating this list regularly.
+
+Below is an extract of a user's chrome Browsing History that has visited a malicious URL.
+
+```
+Name                           Value
+----                           -----
+Browser                        Firefox
+DataType                       History
+URL                            http://van.swpushroller.eu/ajai/wave.txt
+IsMalicious                    True
+User                           C:\Users\STOCKHOLM
+LastVisitTime                  2024-07-07 23:40:55
+```
+Note: An extra text file is also created with a list of the malicious URLs only, for easy identification.
