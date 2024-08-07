@@ -1,6 +1,11 @@
 ## ✨ ChangeLog
 ```bash
 
+Windows: v4.0.2 07/08/2024
+1. Windows: Added hash check for malware detection.
+2. Windows: Minor Bug Fixes.
+3. Windows: Added a notification when Forensicator is not running as admin.
+
 Windows: v4.0.1 09/06/2024
 1. Windows: Adjusted Static file references to adapt to the new Forensicator Github structure.
 2. Linux: Created Forensicator for Linux machines.
