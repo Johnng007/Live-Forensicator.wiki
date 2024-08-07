@@ -23,13 +23,13 @@ You can include additional executables:
 
 If this Flag is supplied the script will download the latest malware hash from `https://bazaar.abuse.ch/export/txt/md5/recent/`
 the resulting download will be saved in the `forensicator-share` folder.
-If you prefer yo supply your own hash source you can declare it in the `config.json` file.
+
+If you prefer to supply your hash source, declare it in the `config.json` file. Just be sure the md5 hashes are saved in new lines and can be downloaded directly from the source as a text file.
 ```
   "hash_source": [
     "https://bazaar.abuse.ch/export/txt/md5/recent/"
   ],
 ```
-Just be sure md5 hashes saved in new lines can be downloaded directly from the source as text file.
 Also, you can supply the malware hashes to the Forensicator by placing the text file in the `Forensicator-share` folder. naming it as `md5hashes.txt`
 
 e.g Result:
