@@ -1,5 +1,3 @@
-# Welcome to the Live-Forensicator wiki Page!
-
 ## Documentation has moved
 
 <a href="https://forensicator.io">
